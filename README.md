@@ -1,4 +1,4 @@
-# Slipline Drift
+# Slipline
 
 Play: https://heyehron.github.io/drift-play/
 

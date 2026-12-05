@@ -1,4 +1,4 @@
-// Slipline Drift service worker: keeps the game playable offline once installed.
+// Slipline service worker: keeps the game playable offline once installed.
 // The page itself (the game, with three.js built in) comes from the network first, so an update shows on the next load (netplay lane,
 // 2026-11-30: a friend on an older cached copy cannot join a newer host); the cached copy answers when there is no network within 3 s.
 // Icons, the manifest and fonts are served from the cache and refreshed in the background; fonts are cached on first use.
